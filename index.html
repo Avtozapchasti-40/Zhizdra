@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Автозапчасти — магазин в г. Жиздра</title>
+<style>
+:root{--page:#fff;--text:#333;--bgc:#c9d6e2;--box:#f3f7fb;--line:#9fb5cc;--link:#0b4a8f;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--page:#2a2f36;--text:#e6e6e6;--bgc:#14181d;--box:#343a43;--line:#556272;--link:#7fb8ff;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;padding:0 0 20px;font:13px/1.5 Tahoma,Verdana,Arial,sans-serif;color:var(--text);background:var(--bgc) repeating-linear-gradient(90deg,transparent 0,transparent 3px,rgba(255,255,255,.12) 3px,rgba(255,255,255,.12) 4px);padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+a{color:var(--link)}
+#page{width:960px;max-width:100%;margin:12px auto;background:var(--page);border:1px solid var(--line);box-shadow:0 0 14px rgba(0,0,0,.35)}
+#top{background:linear-gradient(#4b8ad1,#1a57a0 55%,#124484);color:#fff;padding:16px 22px 12px;border-bottom:4px solid #d01a1a;position:relative}
+#top h1{margin:0;font:bold 38px Georgia,"Times New Roman",serif;text-shadow:2px 2px 3px #0a2850;letter-spacing:1px}
+#top h1 em{color:#ff6b5e;font-style:normal}
+#top .slogan{font-style:italic;color:#dbe9fb;text-shadow:1px 1px 1px #0a2850}
+#top .tel{position:absolute;right:22px;top:18px;text-align:right;font:bold 19px Arial,sans-serif;text-shadow:1px 1px 2px #0a2850}
+#top .tel small{display:block;font:11px Tahoma,sans-serif;color:#cfe0f6}
+#menu{background:linear-gradient(#fdfdfd,#d5dde7);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;margin:0;padding:0;list-style:none}
+#menu a{display:block;padding:9px 20px;color:#1c3f6e;font-weight:bold;text-decoration:none;border-right:1px solid #b6c4d4;text-shadow:0 1px 0 #fff}
+#menu a:hover{background:linear-gradient(#ff8a80,#d01a1a);color:#fff;text-shadow:1px 1px 1px #600}
+#cols{display:flex;gap:16px;padding:16px}
+#side{width:230px;flex:none}
+#main{flex:1;min-width:0}
+.box{background:var(--box);border:1px solid var(--line);border-radius:6px;margin-bottom:16px;overflow:hidden;box-shadow:inset 0 1px 0 rgba(255,255,255,.7)}
+.box h3{margin:0;padding:7px 12px;font:bold 13px Tahoma,sans-serif;color:#fff;text-transform:uppercase;background:linear-gradient(#5a9be0,#1f5fae);text-shadow:1px 1px 1px #0a2850;border-bottom:1px solid #124484}
+.box .in{padding:10px 12px}
+.box ul{margin:0;padding:0 0 0 18px}
+.box li{margin:3px 0}
+h2{font:bold 20px Georgia,serif;color:#124484;border-bottom:2px dotted #d01a1a;padding-bottom:3px;margin:0 0 10px}
+p{margin:0 0 10px;text-align:justify}
+.stat{font-weight:bold;text-align:center;padding:6px;border:1px solid var(--line);border-radius:4px;background:#fff;color:#333}
+.stat.on{color:#0a7d1c;background:#e4f8e6}.stat.off{color:#b01212;background:#fde7e7}
+table{border-collapse:collapse;width:100%}
+td,th{border:1px solid var(--line);padding:5px 8px;text-align:left}
+th{background:linear-gradient(#eef3f9,#cfdbe8);color:#1c3f6e}
+tr.today td{background:#ffe0e0;font-weight:bold;color:#333}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.grid div{border:1px solid var(--line);border-radius:5px;padding:8px 10px;background:var(--page)}
+.grid b{color:#124484}
+.btn{display:inline-block;padding:7px 18px;border:1px solid #8a0c10;border-radius:5px;background:linear-gradient(#ff6b5e,#c8141b);color:#fff;font-weight:bold;text-decoration:none;text-shadow:0 1px 0 #7a0a0a;box-shadow:inset 0 1px 0 #ff9a90,0 1px 2px rgba(0,0,0,.3)}
+.btn:hover{background:linear-gradient(#ff8a80,#e03030)}
+#foot{background:linear-gradient(#1a57a0,#124484);color:#cfe0f6;text-align:center;padding:12px;font-size:11px;border-top:4px solid #d01a1a}
+.photo{display:inline-block;background:#fff;padding:8px 8px 6px;border:1px solid var(--line);box-shadow:2px 2px 6px rgba(0,0,0,.35);text-align:center;cursor:pointer;color:#333}
+.photo img{display:block;width:300px;max-width:100%;height:auto;border:1px solid #ccc}
+.photo span{display:block;font-size:11px;margin-top:5px}
+#lb{display:none;position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:99;align-items:center;justify-content:center;padding:16px;cursor:pointer}
+#lb img{max-width:100%;max-height:100%;border:6px solid #fff}
+@media(max-width:800px){#cols{flex-direction:column}#side{width:100%}#top .tel{position:static;text-align:left;margin-top:6px}#top h1{font-size:30px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div id="page">
+<div id="top">
+<h1>Авто<em>запчасти</em></h1>
+<div class="slogan">Магазин автозапчастей в городе Жиздра</div>
+<div class="tel"><small>Телефон магазина:</small>+7 (910) 607-81-81</div>
+</div>
+<ul id="menu">
+<li><a href="#about">Главная</a></li>
+<li><a href="#news">Новости</a></li>
+<li><a href="#assort">Ассортимент</a></li>
+<li><a href="#photo">Фото</a></li>
+<li><a href="#reviews">Отзывы</a></li>
+<li><a href="#contacts">Контакты</a></li>
+<li><a href="#sched">График работы</a></li>
+</ul>
+
+<div id="cols">
+<div id="side">
+<div class="box"><h3>Сейчас в магазине</h3><div class="in">
+<div class="stat" id="stat">...</div>
+<p style="margin:8px 0 0;text-align:center" id="clock"></p>
+</div></div>
+<div class="box"><h3>Мы продаём</h3><div class="in"><ul>
+<li>Масла и жидкости</li><li>Фильтры</li><li>Свечи и ремни</li><li>Тормозные колодки</li><li>Амортизаторы</li><li>Аккумуляторы</li><li>Лампы</li><li>Автохимию</li><li>Коврики и чехлы</li>
+</ul></div></div>
+</div>
+
+<div id="main">
+<div class="box" id="about"><h3>Добро пожаловать!</h3><div class="in">
+<h2>О магазине</h2>
+<p>Магазин «Автозапчасти» работает в Жиздре с 2019 года. Мы продаём запчасти для отечественных и импортных, легковых и грузовых автомобилей и помогаем подобрать нужную деталь.</p>
+<p>Если детали нет в наличии, мы закажем её для вас. Приходите, мы вам всегда рады!</p>
+<div class="grid">
+<div><b>Работаем</b><br>с 2019 года</div>
+<div><b>На складе</b><br>около 10 000 позиций</div>
+<div><b>Под заказ</b><br>в тот же день</div>
+<div><b>Подбор</b><br>по VIN-коду</div>
+</div>
+</div></div>
+
+<div class="box" id="news"><h3>Новости</h3><div class="in">
+<div style="font-size:11px;color:#888;margin-bottom:2px">26.11.2026 <span style="background:#d01a1a;color:#fff;font-weight:bold;padding:0 5px;border-radius:3px;margin-left:4px">NEW</span></div>
+<h2 style="font-size:17px;border-bottom:1px dotted #d01a1a">Мы переехали!</h2>
+<p style="margin:0">Теперь наш магазин находится на новой локации.</p>
+</div></div>
+
+<div class="box" id="assort"><h3>Ассортимент</h3><div class="in">
+<table>
+<tr><th>Раздел</th><th>Что есть</th></tr>
+<tr><td>Двигатель</td><td>фильтры, свечи, ремни ГРМ, прокладки, помпы, датчики</td></tr>
+<tr><td>Ходовая часть</td><td>амортизаторы, рычаги, шаровые, подшипники, сайлентблоки</td></tr>
+<tr><td>Тормоза</td><td>колодки, диски, барабаны, суппорты, шланги</td></tr>
+<tr><td>Электрика</td><td>аккумуляторы, лампы, предохранители, провода</td></tr>
+<tr><td>Масла и химия</td><td>моторные и трансмиссионные масла, антифриз, омыватель</td></tr>
+</table>
+<p style="margin-top:10px"><b>Автомобили:</b> отечественные, импортные, японские, европейские, легковые, грузовые, УАЗ и так далее.</p>
+</div></div>
+
+<div class="box" id="photo"><h3>Фото</h3><div class="in" style="text-align:center"><div class="photo" id="ph"><img src="photo.jpg" alt="Магазин изнутри"><span>Наш магазин изнутри (нажмите, чтобы увеличить)</span></div></div></div>
+
+<div class="box" id="reviews"><h3>Отзывы покупателей</h3><div class="in">
+<div style="border-left:4px solid #d01a1a;padding:2px 0 2px 10px;margin-bottom:12px"><div style="color:#d01a1a;font-size:18px">★★★★★</div>Хороший магазин, большой ассортимент, вежливые продавцы.</div>
+<div style="border-left:4px solid #d01a1a;padding:2px 0 2px 10px;margin-bottom:12px"><div style="color:#d01a1a;font-size:18px">★★★★★</div>Запчасти на отечественный автопром и иномарки недорого, и в наличии много чего есть.</div>
+<div style="border-left:4px solid #d01a1a;padding:2px 0 2px 10px"><div style="color:#d01a1a;font-size:18px">★★★★★</div>Любые запчасти. Даже под заказ, на следующий день привезут.</div>
+</div></div>
+
+<div class="box" id="contacts"><h3>Контакты</h3><div class="in">
+<p><b>Адрес:</b> Калужская область, г. Жиздра, ул. Урицкого, д. 4</p>
+<p><b>Телефон:</b> +7 (910) 607-81-81</p>
+<a class="btn" href="tel:+79106078181">Позвонить</a>
+</div></div>
+
+<div class="box"><h3>График работы</h3><div class="in">
+<table id="sched">
+<tr><th>День</th><th>Часы работы</th></tr>
+<tr><td>Понедельник</td><td>8:00 – 19:00</td></tr>
+<tr><td>Вторник</td><td>8:00 – 19:00</td></tr>
+<tr><td>Среда</td><td>8:00 – 19:00</td></tr>
+<tr><td>Четверг</td><td>8:00 – 19:00</td></tr>
+<tr><td>Пятница</td><td>8:00 – 19:00</td></tr>
+<tr><td>Суббота</td><td>8:00 – 19:00</td></tr>
+<tr><td>Воскресенье</td><td>8:00 – 18:00</td></tr>
+</table>
+</div></div>
+</div>
+</div>
+
+<div id="foot">© 2019–<span id="yr">2026</span> Магазин «Автозапчасти», г. Жиздра<br>Оптимально для разрешения 1024×768</div>
+</div>
+
+<div id="lb"><img alt=""></div>
+<script>
+(function(){
+var H=[[8,18],[8,19],[8,19],[8,19],[8,19],[8,19],[8,19]];
+var days=['воскресенье','понедельник','вторник','среда','четверг','пятница','суббота'];
+var stat=document.getElementById('stat'),clock=document.getElementById('clock');
+function p(n){return n<10?'0'+n:n}
+function tick(){
+var d=new Date(),day=d.getDay(),now=d.getHours()+d.getMinutes()/60,h=H[day],open=false;
+if(h&&now>=h[0]&&now<h[1])open=true;
+stat.className='stat '+(open?'on':'off');
+stat.textContent=open?'Магазин ОТКРЫТ':'Магазин ЗАКРЫТ';
+clock.textContent=days[day]+', '+p(d.getHours())+':'+p(d.getMinutes())+':'+p(d.getSeconds());
+document.getElementById('yr').textContent=d.getFullYear();
+}
+tick();setInterval(tick,1000);
+var d=new Date().getDay(),rows=document.querySelectorAll('#sched tr');
+rows[d===0?7:d].className='today';
+var lb=document.getElementById('lb');
+document.getElementById('ph').onclick=function(){lb.querySelector('img').src=this.querySelector('img').src;lb.style.display='flex'};
+lb.onclick=function(){lb.style.display='none'};
+})();
+</script>
+</body>
+</html>
